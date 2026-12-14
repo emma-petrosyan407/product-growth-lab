@@ -1,0 +1,13 @@
+{
+  "ga4": {
+    "table": "bigquery-public-data.ga4_obfuscated_sample_ecommerce.events_*",
+    "start_date": "2020-11-01",
+    "end_date": "2021-01-31",
+    "documentation": "https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset"
+  },
+  "hillstrom": {
+    "expected_rows": 64000,
+    "expected_arms": ["Mens E-Mail", "Womens E-Mail", "No E-Mail"],
+    "documentation": "https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html"
+  }
+}
